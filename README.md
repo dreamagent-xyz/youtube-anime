@@ -194,7 +194,7 @@ sudo curl -sL https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp \
 
 ```bash
 # Clone repository
-git clone https://github.com/vikrant-project/youtube-anime.git
+git clone https://github.com/dreamagent-xyz/youtube-anime.git
 cd youtube-anime
 
 # Install Python dependencies
@@ -500,8 +500,8 @@ Teaching Japanese through anime with automated uploads.
 
 ## 📧 Support
 
-- **Issues**: [GitHub Issues](https://github.com/vikrant-project/youtube-anime/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/vikrant-project/youtube-anime/discussions)
+- **Issues**: [GitHub Issues](https://github.com/dreamagent-xyz/youtube-anime/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/dreamagent-xyz/youtube-anime/discussions)
 - **Email**: vikrantranaho me@gmail.com
 
 ---
@@ -562,6 +562,6 @@ sqlite3 anime_automation.db "SELECT * FROM uploads LIMIT 10;"
 
 **Built with ❤️ using Python, NVIDIA AI, and YouTube API**
 
-[Report Bug](https://github.com/vikrant-project/youtube-anime/issues) · [Request Feature](https://github.com/vikrant-project/youtube-anime/issues) · [Documentation](https://github.com/vikrant-project/youtube-anime/wiki)
+[Report Bug](https://github.com/dreamagent-xyz/youtube-anime/issues) · [Request Feature](https://github.com/dreamagent-xyz/youtube-anime/issues) · [Documentation](https://github.com/dreamagent-xyz/youtube-anime/wiki)
 
 </div>
